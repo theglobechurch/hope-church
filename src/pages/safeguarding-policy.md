@@ -11,6 +11,8 @@ We are committed to ensuring that this is a safe place for everyone and take the
 
 Our Designated Safeguarding Lead is Bethan Weaver and our Deputy Safeguarding Lead is Jennifer Garibay. 
 
-To contact us about any Safeguarding matters, or for a copy of our Safeguarding policy please email us at safeguarding@hopevauxhall.co.uk.
+To contact us about any Safeguarding matters, please email us at safeguarding@hopevauxhall.co.uk.
 
 You can access a copy of our Safeguarding Policy [here](src/static/images/september-2026-hope-church-vauxhall-safeguarding-policy-1-.pdf)
+
+*(If the link doesn't work, please email us for a copy)*
