@@ -12,7 +12,7 @@ nextStep:
   - title: Giving
     link: /giving
   - title: Safeguarding Policy
-    link: /safeguarding policy
+    link: /safeguarding-policy
 ---
 Although we meet in a place, Hope Church is really a group of people - a family devoted to God, to each other and to Vauxhall.
 
